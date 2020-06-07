@@ -1,7 +1,6 @@
 # Config
 reload-message: The message told when plugin is reloaded.
 
-money:
 
   message: The message to when player kills a mob. the amount is put after this.
 
