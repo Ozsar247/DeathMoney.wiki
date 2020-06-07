@@ -5,4 +5,4 @@ Setup: [Setup](https://github.com/Ozsar247/DeathMoney/wiki/Setup)
 
 Commands: [Commands](https://github.com/Ozsar247/DeathMoney/wiki/Commands)
 
-Config:
+Config: [Config](https://github.com/Ozsar247/DeathMoney/wiki/Config)
